@@ -215,7 +215,7 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más det
 
 ## 👨‍💻 Autor
 
-Desarrollado como migración del sistema Java original.
+Desarrollado por Nick Baldeon. Se realizó una migración del sistema de Java a Python.
 
 ---
 
