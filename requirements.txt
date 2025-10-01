@@ -1,0 +1,19 @@
+# Sistema de Ventas Python - Dependencias
+# Interfaz Gráfica
+tkinter  # Incluido con Python
+Pillow==10.0.0  # Para manejo de imágenes
+
+# Base de Datos
+mysql-connector-python==8.1.0
+SQLAlchemy==2.0.21
+
+# Reportes y Exportación
+reportlab==4.0.4  # Para generar PDFs
+openpyxl==3.1.2  # Para exportar a Excel
+
+# Utilidades
+python-dateutil==2.8.2
+pandas==2.1.1
+
+# Configuración
+python-dotenv==1.0.0
